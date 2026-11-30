@@ -1,38 +1,38 @@
 # Research briefing
 
-Last updated: 2026-11-29 (daily research run, evening of Nov 28 Toronto time). Re-check every figure on its official source before it goes into a Short.
+Last updated: 2026-11-30 (daily research run, evening of Nov 29 Toronto time). Re-check every figure on its official source before it goes into a Short.
 
 ## Timely Short ideas
 
-Three verified angles tonight, unchanged (quiet night, no new verified items; see `research/2026-11-29.md`). The Canadian Marriott free-night Short (`marriott-canada-free-night-3000`) was made on Nov 27, so that idea is off the list. Chase to Qantas and Cathay Pacific (US), the Flying Blue SAF XP rise on Dec 1 and Amex Canada Fixed Points Travel ending Jan 6, 2027 are still leads; the JAL sale (book by Nov 30) is too close to make. Watch the 2027 TFSA limit, the Aeroplan buy-points bonus (lead, to Dec 10), Qatar's Dec 5 Privilege Deals and the December rate decisions (RBI Dec 2-4, Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17).
+One new verified item tonight: Aeroplan's inactivity rule is now 36 months, not 18 (see `research/2026-11-30.md`). The Wealthsimple 2.5%/CIPF idea was made on Nov 29 (`cdic-vs-cipf-two-shields`), so it's off the list. **The made Short `aeroplan-expiry-nov-30` is out of date** and needs the creator's review. Chase to Qantas and Cathay (US), the Flying Blue SAF XP rise on Dec 1 and Amex Canada Fixed Points Travel ending Jan 6, 2027 are still leads. Watch the 2027 TFSA limit, Qatar's Dec 5 Privilege Deals and the December rate decisions (RBI Dec 2-4, Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17).
 
-1. **(Worldwide) Qatar's monthly Avios sale and its catch.**
+1. **(Aeroplan members, any country) 18 months became 36.**
+   - Aeroplan's terms now make an account inactive only after 36 consecutive months with no earning, redemption or conversion; points are then forfeited. Existing members (as of Nov 29, 2026) move to the new terms on Feb 1, 2027; new members are on them from joining. Reinstatement is discretionary.
+   - Angle: correction/myth-bust of the "Nov 30 deadline", plus the one-action-every-three-years rule. Don't state the co-brand/Elite exemptions or "nothing expires before late 2029" unless Aeroplan's inactivity-policy page confirms them on production day.
+
+   File: `research/2026-11-30.md`. **Expires 2027-01-31.**
+2. **(Worldwide) Qatar's monthly Avios sale and its catch.**
    - Qatar releases Privilege Deals around the 5th of each month: up to 25% off the Avios on Qatar-operated flights, but taxes and surcharges stay in cash, no Avios are earned and Flexi awards are excluded.
    - Only make it with one route and price confirmed on Qatar's own deals page that month. Aim for the Dec 5 release.
 
    Files: `research/2026-11-08.md`, `research/2026-11-09.md`. **Expires 2027-01-05.**
-2. **(Canada only) 2.5% savings, but not CDIC.**
-   - Wealthsimple's savings account pays a flat 2.5% (daily interest, paid monthly, no minimums) and is protected by CIPF up to $1 million, not CDIC, and it has no account or transit number, so no direct deposit into it.
-   - Angle: what "protected" means for each scheme, with the interest math on a round balance. Re-check Wealthsimple's page on production day (last checked Nov 7; recheck before using). Say "in Canada" on screen; no recommendation to open an account.
-
-   File: `research/2026-11-07.md`. **Expires 2026-12-31.**
 3. **(Aeroplan members using Uber) What stops earning on Dec 7.**
    - From Dec 7, 2026: Uber Eats grocery and retail orders earn only at $40 CAD or more; UberXL drops out of Uber Premium earning; a paid Uber One annual membership can earn a 5,000-point Aeroplan Flight Reward Certificate (terms apply); the 250-point monthly bonus ends at the end of 2026.
-   - Angle: a checklist Short ("three changes, one new perk"). Weaker than 1-3 (small amounts, no earn rates on the page); read the certificate terms before scripting. No markets named on the page, so don't say "in Canada" or "in the US" without checking.
+   - Angle: a checklist Short ("three changes, one new perk"). Weaker than 1-2 (small amounts, no earn rates on the page); read the certificate terms before scripting. No markets named on the page, so don't say "in Canada" or "in the US" without checking.
 
    File: `research/2026-11-26.md`. **Expires 2026-12-31.**
 
 Reserve (verified, not in the top list):
-- **(Canada only) 2027 limits** — RRSP $35,390 is official, TFSA still isn't (last checked Nov 22); wait for CRA's TFSA figure and make them together; file `research/2026-11-10.md`.
+- **(Canada only) 2027 limits** — RRSP $35,390 is official, TFSA still isn't (last checked Nov 30); wait for CRA's TFSA figure and make them together; file `research/2026-11-10.md`.
 
 Waiting on verification (don't script yet):
-- **(US) Chase points to Qantas and Cathay, 1:1** — file `research/2026-11-19.md`. Strong angle once an official page confirms it (Chase's how-to-transfer page lists 14 partners, neither Qantas nor Cathay; rechecked Nov 29).
+- **(US) Chase points to Qantas and Cathay, 1:1** — file `research/2026-11-19.md`. Strong angle once an official page confirms it (Chase's how-to-transfer page lists 14 partners, neither Qantas nor Cathay on Nov 29; page unreachable Nov 30).
 - **(Worldwide) Flying Blue SAF/donation XP about 50% dearer from Dec 1** — file `research/2026-11-23.md`. Only worth making if Flying Blue's own status page confirms it before Dec 1.
 
-- **(US to Japan) JAL award sale from 18,900 miles, book by Nov 30** — file `research/2026-11-26.md`. Blog only; deadline passes before the next slot, drop after Nov 30.
 - **(Canada only) Amex Fixed Points Travel ending Jan 6, 2027 for Cobalt, Gold Rewards, Green and other MR cards online** — files `research/2026-11-18.md`, `research/2026-11-27.md`. Strong Canada angle if Amex's own page confirms it.
 
 Already made, so don't repeat these unless the angle is clearly different:
+- **Wealthsimple 2.5% savings, CIPF vs CDIC (Canada)** (`videos/cdic-vs-cipf-two-shields.mp4`, made Nov 29). The Wealthsimple savings facts below stay usable as supporting material.
 - **Canada Marriott Bonvoy card free night now needs $3,000 of spend** (`videos/marriott-canada-free-night-3000.mp4`, made Nov 27). The Amex Marriott Bonvoy (Canada) facts below stay usable as supporting material.
 - **Aeroplan card Black Friday bonus, the spend math (Canada)** (`videos/aeroplan-black-friday-40k-spend.mp4`, made Nov 26). Offer applications close Nov 30; the spend window runs to Jan 15, 2027.
 - **US 2027 tax, the real rate** (`videos/us-2027-tax-real-rate.mp4`, made Nov 25). The IRS 2027 figures below stay usable as supporting material.
@@ -58,7 +58,7 @@ Already made, so don't repeat these unless the angle is clearly different:
 - **Aeroplan stopovers** (`videos/aeroplan-stopover-two-trips.mp4`).
 - **Foreign transaction fees on a trip** (`videos/foreign-fee-trip-math.mp4`). The IDFC FIRST and ICICI facts below stay usable as supporting material.
 - **Aeroplan 15% off the base fare** (`videos/aeroplan-15-off-base-fare.mp4`).
-- **Aeroplan expiry on Nov 30** (`videos/aeroplan-expiry-nov-30.mp4`).
+- **Aeroplan expiry on Nov 30** (`videos/aeroplan-expiry-nov-30.mp4`). **Now out of date:** the 18-month rule it describes was replaced by 36 months (terms checked Nov 30); the creator needs to review it. A correction Short is idea 1 above.
 - **Revolut UK promo-rate cliff, ending Dec 4** (`videos/revolut-promo-rate-cliff.mp4`).
 - **Amex splitting points by card** (`videos/amex-points-split-by-card.mp4`).
 - **Southwest Companion Pass and 2027 tiers** (`videos/southwest-companion-pass-2027.mp4`).
@@ -67,6 +67,8 @@ Already made, so don't repeat these unless the angle is clearly different:
 ## Current facts
 
 Newest first. "Checked" is the date an official page last confirmed the item.
+
+- **Aeroplan inactivity rule, 36 months:** an account becomes inactive after any consecutive 36 months with no accrual, redemption or conversion of points; points on an inactive account are forfeited (subject to applicable law); Family Sharing pool activity counts for each member with 1+ point; 30-60 days' notice where the law requires; reinstatement discretionary, not for accounts inactive before the effective date. Effective Feb 1, 2027 for members as of Nov 29, 2026; immediately for members joining on or after Nov 29, 2026. Exemptions (co-brand cardholders, Elite, minors) and "no inactivity before late 2029" are leads. Source: https://www.aircanada.com/ca/en/aco/home/aeroplan/legal/terms-and-conditions.html (Sections 8, 22) · checked 2026-11-30
 
 - **Marriott Bonvoy Cyber Sale:** members save 25% booking in the app, 15% from the offer page; book by Dec 1, 2026; stays Nov 29, 2026-May 2, 2027; promo code QRI applied on the page. Markets not stated in text (URL suggests US, Canada, CALA); cancellation/prepay terms not stated. Ends Dec 1. Source: https://www.marriott.com/offers/cyber-sale-2026-hws-us-canada-cala-off-257932 · checked 2026-11-28
 - **Aeroplan and Uber, from Dec 7, 2026:** Uber One paid annual membership can earn a 5,000-point Aeroplan Flight Reward Certificate (terms apply, not read); Uber Eats grocery/retail earns only on orders of $40 CAD+; UberXL no longer eligible under Uber Premium earning; 250-point monthly three-category bonus discontinued at the end of 2026. No earn rates or markets named on the page. Source: https://www.aircanada.com/us/en/ado/home/aeroplan/news/aeroplan-and-uber-program-updates.html · checked 2026-11-26
@@ -93,7 +95,7 @@ Newest first. "Checked" is the date an official page last confirmed the item.
 - **IRS tax year 2027 (US), IR-2026-133, Nov 5, 2026:** standard deduction $16,600 single, $33,200 married filing jointly; 37% above $661,375 single / $793,650 joint; gift exclusion $20,000. Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts · checked 2026-11-12
 - **US October 2026 CPI (released Nov 10):** all items +0.4% in the month (seasonally adjusted), core +0.3%. No 12-month change published for October because October 2025 data were never collected (2025 lapse in appropriations). November CPI out Dec 10. Source: https://www.bls.gov/news.release/cpi.htm · checked 2026-11-11
 - **Bilt 2027 program updates (US), announced Oct 27, 2026:** Bilt Cash expires at month-end 12 months after earning (no year-end rollover); Flexible Bilt Cash mode (4% back in Bilt Cash) is retired on each card anniversary unless the cardholder opts out beforehand, irreversibly; hotel redemptions twice a year from Jan 1, 2027 (up to $50 Blue/Silver, $100 Gold/Platinum, $200 eligible Palladium per redemption); Palladium credits become one $600 Bilt Cash credit and Obsidian's $100 hotel credit becomes $100 Bilt Cash, both on the anniversary; Daily Rewards from Jan 15, 2027. Source: https://newsroom.biltrewards.com/2027-bilt-program-updates · checked 2026-11-10
-- **CRA 2027 limits (Canada), posted Oct 28, 2026:** RRSP dollar limit $35,390 (2028: $36,390); money purchase $36,390; DB $4,043.33; DPSP $18,195; YMPE $76,700; YAMPE $87,400. The 2027 TFSA limit is not posted yet (2026: $7,000; still absent on 2026-11-21). Sources: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html · https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html · checked 2026-11-29 (TFSA still absent: What's new page modified 2026-11-09 has no 2027 TFSA entry; limits table modified 2026-10-28 ends at 2026)
+- **CRA 2027 limits (Canada), posted Oct 28, 2026:** RRSP dollar limit $35,390 (2028: $36,390); money purchase $36,390; DB $4,043.33; DPSP $18,195; YMPE $76,700; YAMPE $87,400. The 2027 TFSA limit is not posted yet (2026: $7,000; still absent on 2026-11-21). Sources: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html · https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html · checked 2026-11-30 (TFSA still absent: What's new page modified 2026-11-09 has no 2027 TFSA entry; limits table modified 2026-10-28 ends at 2026)
 
 - **Inflation (latest releases):**
   - Canada: see October CPI above (3.1%).
@@ -157,11 +159,11 @@ Newest first. "Checked" is the date an official page last confirmed the item.
   - $100 Chase Travel hotel credit.
   
   Source: https://www.chase.com/travel/guide/tips/preferred-update · checked 2026-10-30
-- **Aeroplan expiry pause ends Nov 30, 2026.** After that, the 18-month inactivity rule applies, with up to 60 days' email notice. Primary co-brand cardholders and Elite members are exempt. Sources: https://www.aircanada.com/ca/en/aco/home/aeroplan/news/points-expiry-suspended.html · https://www.aircanada.com/us/en/aco/home/aeroplan/your-aeroplan/inactivity-policy.html · checked 2026-11-28 (pause page still says Nov 30, no extension).
 - **Qatar Privilege Club My List:** up to four adults, who must stay on the list for at least six months, and accounts must be at least 30 days old. The terms page sets no earning requirement. Source: https://www.qatarairways.com/en/Privilege-Club/terms-and-conditions/my-list.html · checked 2026-10-30
 
 ## Ended or changed this week
 
+- **Nov 30 run: Aeroplan inactivity is now 36 months, not 18** (official terms; existing members from Feb 1, 2027). Don't say Aeroplan points expire after 18 months, and don't say Nov 30 is a deadline. The Aeroplan expiry-pause fact is retired. `aeroplan-expiry-nov-30` is out of date. Wealthsimple CIPF Short made (`cdic-vs-cipf-two-shields`). TFSA 2027 still not announced. Amex Canada Fixed Points Travel still shows no end date. Chase's partner page couldn't be fetched (Qantas/Cathay stays a lead). **Ended: JAL sale lead and Southwest one-trip Companion Pass registration (lead, Nov 29). Ending soon: Amex Aeroplan Black Friday applications (Nov 30); Marriott Cyber Sale and Flying Blue SAF XP lead (Dec 1); Revolut UK 5% (Dec 4).**
 - **Nov 29 run: quiet, no new verified items.** TFSA 2027 still not announced (CRA rechecked). Aeroplan news index has nothing after Nov 25. Chase to Qantas and Cathay still absent from Chase's partner list. Amex Canada Fixed Points Travel page shows no end date (the Jan 6, 2027 end stays a lead). Revolut UK 5% still ends Dec 4. Wealthsimple's November changelog has no rate or fee changes. New lead to ignore: a "40,000 Avios" jump for Qatar Qsuite London-Doha via BA (no figures, no official source). **Ending soon: Aeroplan expiry pause, Amex Aeroplan Black Friday applications and the JAL sale lead (Nov 30); Marriott Cyber Sale (Dec 1); Flying Blue SAF XP rise lead (Dec 1); Revolut UK 5% (Dec 4).**
 - **Nov 28 run: one new verified item, Marriott Bonvoy Cyber Sale** (25% in the app / 15% otherwise, book by Dec 1, stays to May 2, 2027; no Short angle). Canadian Marriott free-night Short is made (`marriott-canada-free-night-3000`). TFSA 2027 still not announced (CRA rechecked Nov 27; Money.ca's $7,500 is a projection). Aeroplan expiry pause still ends Nov 30; Aeroplan news index has nothing after Nov 25. Amex Canada Fixed Points Travel page couldn't be fetched. **Ending soon: Aeroplan expiry pause and Amex Aeroplan Black Friday applications (Nov 30); JAL award sale (lead, Nov 30); Marriott Cyber Sale (Dec 1); Revolut UK 5% boosted rate (Dec 4).**
 - **Nov 27 run: quiet, no new verified items or leads.** Aeroplan Black Friday card Short is made (`aeroplan-black-friday-40k-spend`). TFSA 2027 still not announced (CRA What's new rechecked Nov 26). Aeroplan expiry pause still ends Nov 30 (rechecked); Aeroplan news index has nothing after the Nov 25 Uber item. Chase to Qantas and Cathay, the Flying Blue Dec 1 SAF XP rise and Amex Canada Fixed Points Travel ending Jan 6, 2027 are still leads. **Ending this weekend: Aeroplan expiry pause and the Amex Aeroplan Black Friday application window (both Nov 30); JAL award sale (lead, Nov 30).**
