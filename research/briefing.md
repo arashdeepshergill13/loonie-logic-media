@@ -1,35 +1,46 @@
 # Research briefing
 
-Last updated: 2026-12-03 (daily research run, evening of Dec 2 Toronto time). Re-check every figure on its official source before it goes into a Short.
+Last updated: 2026-12-04 (daily research run, evening of Dec 3 Toronto time). Re-check every figure on its official source before it goes into a Short.
 
 ## Timely Short ideas
 
-New tonight: **CRA set the 2027 TFSA limit at $7,500 (Canada)**, verified (see `research/2026-12-03.md`). The Wealthsimple Dec 11 Short is made (`wealthsimple-no-cash-back-abroad`). India lead: **Axis Atlas transfers cut 75% from Jan 1, 2027 and the Atlas fee doubles to ₹10,000 from July 1, 2027** (still not on any Axis page fetched). **The made Shorts `aeroplan-expiry-nov-30` and `uk-cash-isa-limit-cut` are still out of date**, and `wealthsimple-2-percent-vs-1-percent` / `cdic-vs-cipf-two-shields` predate the Wealthsimple change; all need the creator's review. Chase to Qantas and Cathay (US), Amex Canada Fixed Points Travel ending Jan 6, 2027, ICICI's Dec 11/15 card changes (India), Chase to Virgin Atlantic 40% (to Dec 30) and Hilton's 120% buy-points sale (to Dec 31) are leads. Watch Qatar's Dec 5 Privilege Deals and the December rate decisions (RBI Dec 4, Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17).
+New tonight: **Axis's own notice confirms the Atlas transfer cut on Jan 1, 2027 (India)**, verified; **Priority Pass visit/guest fee rises to $38 / £28 / €35 on Jan 6, 2027** (worldwide), verified; **Cathay Asia Miles partner awards cost more for tickets issued from Jan 5, 2027, and Companion Ticket Awards end** (worldwide), verified (figures still a lead). The TFSA 2027 Short is made (`tfsa-2027-7500-jan-1`). **The made Shorts `aeroplan-expiry-nov-30` and `uk-cash-isa-limit-cut` are still out of date**, and `wealthsimple-2-percent-vs-1-percent` / `cdic-vs-cipf-two-shields` predate the Wealthsimple change; all need the creator's review. Watch Qatar's Dec 5 Privilege Deals and the December rate decisions (RBI Dec 4, Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17).
 
-1. **(Canada only) Jan 1 gives you $7,500 of new TFSA room, plus this year's withdrawals.**
-   - CRA's 2027 TFSA dollar limit is $7,500 (posted Dec 1, 2026; $7,000 in 2024-2026), the first rise since 2024. Withdrawals made in 2026 are added back on Jan 1, 2027. Cumulative room for someone 18+ and resident since 2009 who never contributed: $109,000 through 2026, $116,500 from Jan 1, 2027 (our sum of CRA's year table; show it as a calculation).
-   - Angle: "new year's room" (new limit + re-added withdrawals + the cumulative stat). Clearly different from `tfsa-refill-trap` (same-year re-contribution penalty). The RRSP 2027 limit ($35,390) can be a single supporting beat at most.
+1. **(India only) Axis Atlas miles buy a quarter of the airline miles from Jan 1.**
+   - Axis notice: from Jan 1, 2027, Group A transfers are 2 EDGE Miles = 1 partner mile and Group B 1:1; Axis's transfer page still shows 1 EDGE Mile = 2 partner points today. Atlas fee ₹10,000 + taxes for renewals from July 1, 2027 (₹5,000 before).
+   - Angle: the 1:2 vs 2:1 math on one example award, plus "transfer only for a seat you can see" (transfers are final). Don't name which partners are Group A until Axis's list is confirmed; say "airline partners".
 
-   File: `research/2026-12-03.md`. **Expires 2027-01-31.**
-2. **(Worldwide) Qatar's monthly Avios sale and its catch.**
+   File: `research/2026-12-04.md`. **Expires 2026-12-31.**
+2. **(Worldwide) Your lounge guest costs $38 / £28 / €35 from Jan 6.**
+   - Priority Pass: chargeable and guest visits $38, £28 or €35 from Jan 6, 2027 (first rise in over four years). Card-provided members' terms may differ; old fee ($35 US) is a lead.
+   - Angle: round-trip family math (2 paid guests × 2 visits × $38 = $152), currency named per country. Don't claim a specific card's guest allowance without its own terms page.
+
+   File: `research/2026-12-04.md`. **Expires 2027-02-28.**
+3. **(Worldwide) Asia Miles partner awards: book by Jan 4.**
+   - Cathay: tickets issued from Jan 5, 2027 need more miles on partner airlines (by route and cabin); old prices until Jan 4, 23:59 HKT; Companion Ticket Awards end; Cathay's own Standard awards and oneworld multi-carrier awards unchanged.
+   - Make it only with one before/after figure confirmed on Cathay's award chart (blog figures: up to 20%).
+
+   File: `research/2026-12-04.md`. **Expires 2027-01-04.**
+4. **(Worldwide) Qatar's monthly Avios sale and its catch.**
    - Qatar releases Privilege Deals around the 5th of each month: up to 25% off the Avios on Qatar-operated flights, but taxes and surcharges stay in cash, no Avios are earned and Flexi awards are excluded.
    - Only make it with one route and price confirmed on Qatar's own deals page that month. Aim for the Dec 5 release.
 
    Files: `research/2026-11-08.md`, `research/2026-11-09.md`. **Expires 2027-01-05.**
-3. **(Aeroplan members using Uber) What stops earning on Dec 7.**
+5. **(Aeroplan members using Uber) What stops earning on Dec 7.**
    - From Dec 7, 2026: Uber Eats grocery and retail orders earn only at $40 CAD or more; UberXL drops out of Uber Premium earning; a paid Uber One annual membership can earn a 5,000-point Aeroplan Flight Reward Certificate (terms apply); the 250-point monthly bonus ends at the end of 2026.
-   - Angle: a checklist Short ("three changes, one new perk"). Weaker than 1 (small amounts, no earn rates on the page); read the certificate terms before scripting. No markets named on the page, so don't say "in Canada" or "in the US" without checking.
+   - Weaker (small amounts, no earn rates on the page); read the certificate terms before scripting. No markets named on the page.
 
    File: `research/2026-11-26.md`. **Expires 2026-12-31.**
 
 Waiting on verification (don't script yet):
-- **(India only) Axis Atlas transfers to airlines cut from 1:2 to 2:1, hotels 1:2 to 1:1, from Jan 1, 2027; Atlas fee ₹5,000 to ₹10,000 + GST for renewals from July 1, 2027; Magnus for Burgundy earn, transfer and pooling cuts** — files `research/2026-12-02.md`, `research/2026-12-03.md`. Strong "transfer before Dec 31, but only for a real award" angle once Axis's own page or notice confirms it (Axis's miles-transfer page still showed 1:2 on Dec 3; announcements page has nothing new).
-- **(US) Chase points to Qantas and Cathay, 1:1** — file `research/2026-11-19.md`. Strong angle once an official page confirms it (Chase's how-to-transfer page lists 14 partners, neither Qantas nor Cathay, rechecked Dec 2).
-- **(India only) ICICI card changes: insurance covers and INOX benefit withdrawn Dec 15; replacement fee ₹300 + GST from Dec 11** — file `research/2026-12-01.md`. Only with ICICI's own notice confirming which cards.
-
-- **(Canada only) Amex Fixed Points Travel ending Jan 6, 2027 for Cobalt, Gold Rewards, Green and other MR cards online** — files `research/2026-11-18.md`, `research/2026-11-27.md`, `research/2026-12-01.md` (Amex page still shows no end date and lists Cobalt and Gold Rewards as eligible on Dec 2). Strong Canada angle if Amex's own page confirms it.
+- **(US) Chase points to Qantas and Cathay, 1:1** — file `research/2026-11-19.md`. Chase's page last checked Dec 2 (couldn't be fetched Dec 3).
+- **(India only) ICICI card changes: insurance covers and INOX benefit withdrawn Dec 15; replacement fee ₹300 + GST from Dec 11** — file `research/2026-12-01.md`. Only with ICICI's own notice.
+- **(Canada only) Amex Fixed Points Travel ending Jan 6, 2027 for Cobalt, Gold Rewards, Green and other MR cards** — files `research/2026-11-18.md`, `research/2026-11-27.md`, `research/2026-12-01.md`.
+- **(Aeroplan, worldwide) More United economy award seats on trips that include Air Canada or another partner, from Dec 1** — file `research/2026-12-04.md`. No Aeroplan page yet.
+- **(India only) Axis Magnus and Magnus for Burgundy earn, transfer and pooling cuts from Jan 1, 2027** — files `research/2026-12-02.md`, `research/2026-12-03.md`. Revision PDFs not yet fetched.
 
 Already made, so don't repeat these unless the angle is clearly different:
+- **TFSA 2027: $7,500 new room on Jan 1 (Canada)** (`videos/tfsa-2027-7500-jan-1.mp4`, made Dec 3). The CRA 2027 facts below stay usable as supporting material.
 - **Wealthsimple card stops earning cash back abroad on Dec 11 (Canada)** (`videos/wealthsimple-no-cash-back-abroad.mp4`, made Dec 2). The Wealthsimple Dec 11 facts below stay usable as supporting material.
 - **Aeroplan inactivity 18 months to 36** (`videos/aeroplan-36-month-clock.mp4`, made Nov 30). The Aeroplan inactivity facts below stay usable as supporting material.
 - **Wealthsimple 2.5% savings, CIPF vs CDIC (Canada)** (`videos/cdic-vs-cipf-two-shields.mp4`, made Nov 29). The Wealthsimple savings facts below stay usable as supporting material.
@@ -67,6 +78,10 @@ Already made, so don't repeat these unless the angle is clearly different:
 ## Current facts
 
 Newest first. "Checked" is the date an official page last confirmed the item.
+
+- **Axis Atlas (India) revision notice:** from Jan 1, 2027, Miles Transfer ratios Group A 2 EDGE Miles = 1 partner mile/point, Group B 1:1 (now 1 EDGE Mile = 2 partner points, Marriott 2:1, per Axis's transfer page); annual fee ₹10,000 + taxes for renewals on or after July 1, 2027 (₹5,000 + taxes before). Group lists not on the notice. Sources: https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf · https://axisbank.com/miles-transfer/ · checked 2026-12-04
+- **Priority Pass visit fee from Jan 6, 2027:** chargeable visits including guests $38 / £28 / €35; earlier visits at the old rate; Standard plan fee unchanged; Standard Plus and Prestige fees and included visits change at renewal (amounts not on the page); card-provided members' terms may differ. Source: https://www.prioritypass.com/en/visitfeeincrease · checked 2026-12-04
+- **Cathay Pacific Asia Miles partner awards:** more miles needed (by route and cabin) for tickets issued from Jan 5, 2027; old prices until Jan 4, 23:59 HKT; Companion Ticket Awards end Jan 5; Cathay Standard/Upgrade awards and oneworld multi-carrier awards unchanged. No figures on the notice. Source: https://www.cathaypacific.com/cx/en_AE/latest-news/membership/upcoming-changes-to-airline-partner-awards-redemptions.html · checked 2026-12-04
 
 - **CRA 2027 TFSA dollar limit $7,500 (Canada), posted Dec 1, 2026:** up from $7,000 (2024-2026). Same update: 2027 ALDA limit $190,000; RESP educational assistance payment threshold $30,225. Year-by-year TFSA limits from CRA's table sum to $109,000 (2009-2026) and $116,500 (2009-2027) — our arithmetic, for someone eligible since 2009. Sources: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html · https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html · checked 2026-12-03
 
@@ -144,12 +159,6 @@ Newest first. "Checked" is the date an official page last confirmed the item.
   - 0.99% MakeMyTrip ICICI Travel card
   
   Source: https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges · checked 2026-11-01
-- **Revolut UK boosted savings:**
-  - 5% AER (variable) on up to £25,000, for customers who signed up between Jun 5 and Aug 4, 2026.
-  - It ends Dec 4, 2026. After that the plan base rate applies: 2.9% on Standard, up to 4% on Ultra.
-  - Sign-ups are closed.
-  
-  Sources: https://www.revolut.com/news/revolut_launches_market_leading_5_boosted_savings_rate_for_new_uk_customers/ · https://help.revolut.com/help/app-features/savings-vaults/question-savings-promotional-campaign/ · checked 2026-11-29 (no extension shown)
 - **Bank of Canada policy rate 2.5%.** It was raised 25 bp on Oct 28, 2026. The Bank Rate is 2.75% and the deposit rate 2.45%. Next decision Dec 9, 9:45 AM ET (https://www.bankofcanada.ca/2026/12/, checked 2026-11-23). Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/ · checked 2026-10-30
 - **US federal funds target 3.75-4%.** Held on Oct 28, 2026, by a 10-2 vote; both dissents were for a hike. Next meeting Dec 8-9. Source: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm · checked 2026-10-30
 - **Amex US Membership Rewards:** each newly opened card gets its own rewards account, and cancelling the last card linked to an account forfeits its points. Source: https://www.americanexpress.com/us/rewards/membership-rewards/terms/ · checked 2026-10-30
@@ -165,6 +174,7 @@ Newest first. "Checked" is the date an official page last confirmed the item.
 
 ## Ended or changed this week
 
+- **Dec 4 run: Axis Atlas cut now verified on Axis's own notice (India)** — from Jan 1, 2027, don't quote 1 EDGE Mile = 2 airline miles. **Priority Pass fee $38 / £28 / €35 from Jan 6, 2027 verified** — don't quote $35 for visits from that date. **Cathay Asia Miles partner awards dearer from Jan 5, 2027; Companion Ticket Awards end** (verified). TFSA 2027 Short made (`tfsa-2027-7500-jan-1`). New leads: Aeroplan extra United economy seats (Dec 1), Amex Canada MR to ALL Accor 30% (to Dec 13), Virgin Red US 75,000 (accounts opened Dec 1-7). **Ended: Revolut UK 5% boosted rate (Dec 4; dropped from current facts, base rate applies); Chase to IHG/Wyndham bonuses (lead, Dec 3). RBI decides Dec 4 (after this run).**
 - **Dec 3 run: 2027 TFSA limit is $7,500 (Canada), verified** — stop saying it hasn't been announced, and don't use $7,000 for 2027. Wealthsimple Dec 11 Short made (`wealthsimple-no-cash-back-abroad`). Axis Atlas lead adds a fee rise to ₹10,000 from July 1, 2027 (still unconfirmed by Axis). New leads: Hilton buy points up to 120% (Dec 2-31), Flying Blue buy miles (to Dec 21). Amex Canada Fixed Points Travel: MR terms still show no end. Aeroplan news index unchanged. Wealthsimple savings page still shows 2.5% flat. **Ending: Chase to IHG/Wyndham bonuses Dec 3 (lead); Revolut UK 5% Dec 4. RBI decides Dec 4.**
 - **Dec 2 run: Wealthsimple changes on Dec 11 verified (Canada):** from that date don't say the Wealthsimple card earns 2% "on everything" (foreign-currency purchases earn no cash back), and don't quote today's chequing rates as lasting. New India lead: **Axis Atlas 75% transfer cut and Magnus cuts from Jan 1, 2027.** New US leads: Chase to Virgin Atlantic 40% (to Dec 30), Capital One to Qatar 15% (to Dec 14). TFSA 2027 still not announced; Aeroplan news index unchanged; Chase still lists no Qantas or Cathay; Amex Canada Fixed Points Travel still shows no end date. **Ended Dec 1: Marriott Cyber Sale (dropped from current facts); Chase to Avios 30% and Capital One to Copa 30% (leads). In effect Dec 1: SBI Card 1% fuel and transport fees (India); Flying Blue SAF XP at €15 (lead). Ending: Chase to IHG/Wyndham bonuses Dec 3 (lead); Revolut UK 5% Dec 4.**
 - **Dec 1 run: quiet, no new verified items.** Aeroplan 36-month Short made (`aeroplan-36-month-clock`). TFSA 2027 still not announced (CRA rechecked). Aeroplan news index has nothing after Nov 25. Amex Canada Fixed Points Travel page still shows no end date. Chase, ICICI, Revolut and Qatar pages couldn't be fetched. New lead: ICICI card insurance/INOX cuts Dec 15 and replacement fee rise Dec 11 (India). **Ended: Amex Aeroplan Black Friday applications (Nov 30); Capital One to Flying Blue 20% and Amex MR to Virgin Atlantic 30% (leads, Nov 30). Ending: Marriott Cyber Sale, Chase to Avios 30% (lead) and Capital One to Copa 30% (lead) on Dec 1; Flying Blue SAF XP goes to €15 per XP Dec 1 (lead); Chase to IHG/Wyndham bonuses Dec 3 (lead); Revolut UK 5% Dec 4.**
