@@ -1,10 +1,10 @@
 # Research briefing
 
-Last updated: 2026-12-08 (daily research run, evening of Dec 7 Toronto time). Re-check every figure on its official source before it goes into a Short.
+Last updated: 2026-12-09 (daily research run, evening of Dec 8 Toronto time). Re-check every figure on its official source before it goes into a Short.
 
 ## Timely Short ideas
 
-Quiet tonight: two verified single-country items (US: Southwest Plus card bonus still counts toward a Companion Pass through 2027; India: HDFC BizBlack Metal reward changes Dec 21; see Current facts). The Short `rbi-hike-same-emi-cost` is made, so the RBI EMI idea is retired. Avios Hotels still shows 10 per £1 (the Dec 14 cut stays a lead). Qatar's Dec 14 Privilege Deals deadline (last checked Dec 6) still stands. **The made Shorts `aeroplan-expiry-nov-30` and `uk-cash-isa-limit-cut` are still out of date**, and `wealthsimple-2-percent-vs-1-percent` / `cdic-vs-cipf-two-shields` predate the Wealthsimple change; all need the creator's review. Still to come: Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17.
+Quiet tonight: no new verified item. New leads only (Priority Pass Prestige cap and plan price rises Jan 6, 2027; Flying Blue December promo prices; Axis Magnus details); see `research/2026-12-09.md`. Short `ba-guaranteed-reward-seats` was made Dec 8. Avios Hotels still shows 10 per £1 (the Dec 14 cut stays a lead). Qatar's Dec 14 Privilege Deals deadline (last checked Dec 6) still stands. **Tomorrow (Dec 9): Fed statement and Bank of Canada at 9:45 AM ET** — idea 4 opens once the Bank of Canada decision is on bankofcanada.ca. **The made Shorts `aeroplan-expiry-nov-30` and `uk-cash-isa-limit-cut` are still out of date**, and `wealthsimple-2-percent-vs-1-percent` / `cdic-vs-cipf-two-shields` predate the Wealthsimple change; all need the creator's review. Still to come: Fed Dec 8-9, Bank of Canada Dec 9 at 9:45 AM ET, Bank of England Dec 17.
 
 1. **(Worldwide, India reach) Business class to Kochi, Colombo or Dhaka for 25% fewer Avios: book by Dec 14.**
    - Qatar Privilege Deals: 25% off awards on Qatar-operated flights to/from the featured cities, book by Dec 14, 2026, travel by Jan 31, 2027. Business destinations: Baku, Bucharest, Colombo, Dhaka, Jakarta, Kochi, Kuala Lumpur, Nairobi. Catch: taxes and surcharges in cash, no Avios earned, no Flexi awards.
@@ -23,24 +23,27 @@ Quiet tonight: two verified single-country items (US: Southwest Plus card bonus 
    File: `research/2026-11-26.md`. **Expires 2026-12-31.**
 4. **(Canada) What the Bank of Canada's Dec 9 decision does to a variable mortgage or savings rate** — only once the decision is published on bankofcanada.ca (policy rate 2.5% until then; Desjardins forecasts a 25 bp hike, a lead). Pair with the Fed (Dec 8-9) only if both are out; keep it one idea with one worked example and labelled assumptions.
 
-   File: `research/2026-10-30.md` (current rate); decision due Dec 9, 9:45 AM ET. **Expires 2027-01-09.**
+   Files: `research/2026-10-30.md` (current rate), `research/2026-12-09.md` (Dec 9, 9:45 AM ET time confirmed on the Bank's advisory). **Expires 2027-01-09.**
 
 Only four ideas tonight: nothing new and verified reaches several countries.
 
 Waiting on verification (don't script yet):
 - **(US) Southwest card applications by Dec 14 for a Companion Pass through 2027** — file `research/2026-12-08.md`. Chase's page confirms the Companion Pass wording but not the Dec 14 date; US-only and `southwest-companion-pass-2027` is already made.
 - **(Worldwide) Under Canvas joins World of Hyatt's award chart (Categories 5-7) on Jan 1, 2027** — file `research/2026-12-08.md`.
-- **(US and Europe) Flying Blue December Promo Rewards: 25% off, book by Dec 31, travel by May 31, 2027** (reported business Europe-US from 45,000 miles vs 60,000) — file `research/2026-12-06.md`. Flying Blue's pages couldn't be fetched; only with prices seen on Flying Blue's site.
+- **(Worldwide, paid Priority Pass members) Prestige reportedly capped at 20 visits + 1 guest; Standard Plus $349, Prestige $499 from Jan 6, 2027** — file `research/2026-12-09.md`. Priority Pass's page confirms changes at renewal but no figures.
+- **(US and Europe) Flying Blue December Promo Rewards: 25% off, book by Dec 31, travel by May 31, 2027** (reported business Europe-US from 45,000 miles; route list in `research/2026-12-09.md`) — file `research/2026-12-06.md`. Flying Blue's pages couldn't be fetched; only with prices seen on Flying Blue's site.
 - **(US) Chase points to Qantas and Cathay, 1:1** — file `research/2026-11-19.md`. Chase's transfer page still didn't list them on Dec 6.
 - **(India only) ICICI card changes: insurance covers and INOX benefit withdrawn Dec 15; replacement fee ₹300 + GST from Dec 11** — file `research/2026-12-01.md`. Only with ICICI's own notice.
 - **(Canada only) Amex Fixed Points Travel ending Jan 6, 2027 for Cobalt, Gold Rewards, Green and other MR cards** — files `research/2026-11-18.md`, `research/2026-11-27.md`, `research/2026-12-01.md`.
 - **(Aeroplan, worldwide) More United economy award seats on trips that include Air Canada or another partner, from Dec 1** — files `research/2026-12-04.md`, `research/2026-12-06.md`. No Aeroplan page yet (news index rechecked Dec 6).
-- **(India only) Axis Magnus and Magnus for Burgundy earn, transfer and pooling cuts from Jan 1, 2027** — files `research/2026-12-02.md`, `research/2026-12-03.md`. Revision PDFs not yet fetched.
+- **(India only) Axis Magnus and Magnus for Burgundy earn, transfer and pooling cuts from Jan 1, 2027** — files `research/2026-12-02.md`, `research/2026-12-03.md`, `research/2026-12-09.md`. Revision PDFs not yet fetched.
+- **(Canada) TD Aeroplan Visa Infinite Privilege Maple Leaf Lounge guest after Dec 31, 2026** — file `research/2026-12-09.md`. Sources conflict (ending vs. expanding worldwide); don't script.
 - **(Worldwide) Best Western Rewards becomes WorldHotels Rewards on Jan 5, 2027** (3 tiers, points don't expire) — file `research/2026-12-05.md`.
 - **(Worldwide) Marriott Bonvoy one-tier drop for members missing 2026 requalification** — file `research/2026-12-05.md`.
 - **(UK, Avios collectors) Avios Hotels earn cut from 10 to 5 Avios per £1 for bookings from Dec 14** — file `research/2026-12-07.md`. BA's Avios Hotels page still showed 10 per £1 on Dec 7.
 
 Already made, so don't repeat these unless the angle is clearly different:
+- **BA guaranteed reward seats** (`videos/ba-guaranteed-reward-seats.mp4`, made Dec 8; check the video for its exact angle).
 - **RBI hike, same EMI, higher cost (India)** (`videos/rbi-hike-same-emi-cost.mp4`, made Dec 7). The RBI facts below stay usable as supporting material.
 - **Aeroplan distance band / layover** (`videos/aeroplan-distance-band-layover.mp4`, made Dec 6; check the video for its exact angle).
 - **Axis Atlas transfer cut on Jan 1 (India)** (`videos/axis-atlas-transfer-cut-jan-1.mp4`, made Dec 5). The Axis Atlas facts below stay usable as supporting material.
@@ -170,7 +173,7 @@ Newest first. "Checked" is the date an official page last confirmed the item.
   - 0.99% MakeMyTrip ICICI Travel card
   
   Source: https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges · checked 2026-11-01
-- **Bank of Canada policy rate 2.5%.** It was raised 25 bp on Oct 28, 2026. The Bank Rate is 2.75% and the deposit rate 2.45%. Next decision Dec 9, 9:45 AM ET (https://www.bankofcanada.ca/2026/12/, checked 2026-11-23). Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/ · checked 2026-10-30
+- **Bank of Canada policy rate 2.5%.** It was raised 25 bp on Oct 28, 2026. The Bank Rate is 2.75% and the deposit rate 2.45%. Next decision Dec 9, 9:45 AM ET (https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/, checked 2026-12-09). Source: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/ · checked 2026-10-30
 - **US federal funds target 3.75-4%.** Held on Oct 28, 2026, by a 10-2 vote; both dissents were for a hike. Next meeting Dec 8-9. Source: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm · checked 2026-10-30
 - **Amex US Membership Rewards:** each newly opened card gets its own rewards account, and cancelling the last card linked to an account forfeits its points. Source: https://www.americanexpress.com/us/rewards/membership-rewards/terms/ · checked 2026-10-30
 - **Chase Sapphire Preferred (US):**
@@ -184,6 +187,7 @@ Newest first. "Checked" is the date an official page last confirmed the item.
 
 ## Ended or changed this week
 
+- **Dec 9 run (evening of Dec 8): quiet, no new verified items.** Short made: `ba-guaranteed-reward-seats`. New leads: Priority Pass Prestige 20-visit cap and Standard Plus/Prestige price rises (Jan 6, 2027); Flying Blue December promo route prices; Axis Magnus caps (Jan 1), pooling end (Apr 1) and ₹15,000 fee (Jul 1); conflicting reports on TD Aeroplan VIP lounge guest access after Dec 31. Rechecked: Avios Hotels still 10 per £1; Bank of Canada decision confirmed for Dec 9, 9:45 AM ET. **Ignore a Dec 8 story dating Priority Pass's increase to Dec 8 — the official date is Jan 6, 2027. Ended Dec 8 (leads): BMO VIPorter 50-million-point pool (Canada); Capital One Venture record offer (Dec 7, US). Next: Fed and Bank of Canada Dec 9, Amex MR to Marriott 35% ends Dec 10 (lead), US CPI Dec 10, Wealthsimple changes Dec 11, Southwest card cutoff and Qatar Privilege Deals Dec 14, Canada CPI Dec 14, UK CPI Dec 16, Bank of England Dec 17, Qatar tier restoration bookings close Dec 18 (lead), HDFC BizBlack Dec 21.**
 - **Dec 8 run: quiet.** Short made: `rbi-hike-same-emi-cost`. New verified: Southwest Plus card Companion Pass wording (US); HDFC BizBlack Metal changes Dec 21 (India). New leads: Under Canvas on Hyatt's chart Jan 1; Bask Bank AAdvantage offer; points sales (Atmos to Dec 19, Flying Blue to Dec 21, Hilton to Dec 31, IHG Cyber Sale book by Dec 15). Avios Hotels (still 10 per £1), Bank of Canada (no decision yet) and Bank of England (4%) rechecked. Flying Blue pages still won't load. **Ended Dec 7: BA Avios purchase discount and Marriott 45% points sale (leads); Capital One Venture 75,000 and Virgin Red 75,000 offers (leads). Next: Fed Dec 8-9 and Bank of Canada Dec 9 (25 bp hikes forecast, leads), Amex MR to Marriott 35% ends Dec 10 (lead), US CPI Dec 10, Wealthsimple changes Dec 11, Southwest card cutoff and Qatar Privilege Deals Dec 14, Canada CPI Dec 14, UK CPI Dec 16, Bank of England Dec 17, HDFC BizBlack Dec 21.**
 - **Dec 7 run: quiet.** Short made: `aeroplan-distance-band-layover`. New verified: BMO chequing fee-waiver balances and wire fees rise Feb 1, 2027 (Canada). New lead: Avios Hotels 5 per £1 from Dec 14 (not on BA's page yet). Amex Canada Fixed Points Travel (no end date), Aeroplan news index (nothing after Nov 25) and Chase partners (no Chase page) rechecked, unchanged. **Ended: Qatar Avios purchase bonus (lead, Dec 6); Marriott points sale and Virgin Red US 75,000 (leads, Dec 7). In effect Dec 7: Aeroplan-Uber changes. Next: Fed Dec 8-9 and Bank of Canada Dec 9 (both forecast to hike 25 bp, leads), US CPI Dec 10, Wealthsimple changes Dec 11, Qatar Privilege Deals booking deadline Dec 14, Bank of England Dec 17.**
 - **Dec 6 run: quiet.** Axis Atlas Short made (`axis-atlas-transfer-cut-jan-1`). New verified: Hilton to LATAM Pass conversions (minor, no rate). New leads: Flying Blue December Promo Rewards (book by Dec 31); US November payrolls -6,000 (Fed hike widely expected Dec 8-9, speculation); Capital One to Copa 30% extended to Dec 31; Marriott buy points up to 45% (Dec 1-7). Qatar deals, Chase partners and Aeroplan news rechecked, unchanged. Old news resurfacing (don't treat as new): Marriott "up to 16%" award rise is July 2026. **Ending: Marriott points sale and Virgin Red US 75,000 (leads) Dec 7; Aeroplan-Uber changes take effect Dec 7. Next: Fed Dec 8-9, Bank of Canada Dec 9, US CPI Dec 10, Bank of England Dec 17.**
