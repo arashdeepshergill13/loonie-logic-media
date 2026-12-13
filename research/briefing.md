@@ -11,7 +11,7 @@ Last updated: 2026-12-13 (daily research run, evening of Dec 12 Toronto time). R
    - Blogs (leads) report Doha-Kochi/Colombo/Dhaka business 35,000 → 26,250 Avios and Doha-Kuala Lumpur 50,000 → 37,500 one-way; only make it with one route's Avios price seen on Qatar's site (the deals page shows none).
 
    Files: `research/2026-12-11.md`, `research/2026-12-05.md`. **Expires 2026-12-14.**
-2. **(US only) Your Amex Platinum $300 hotel credit gets harder to use on Jan 1.**
+2. **(US only) Your Amex Platinum $300 hotel credit gets harder to use on Jan 1.** **Made Dec 12 as `amex-fhr-two-night-jan-1`; don't repeat.**
    - Up to $300 per half-year ($600 a year) on prepaid Fine Hotels + Resorts, Hotel Collection and Airbnb Luxe bookings through Amex Travel. From Jan 1, 2027, Fine Hotels + Resorts also needs a two-night minimum (Hotel Collection and Airbnb Luxe already do). One-night FHR stays still qualify through Dec 31, 2026, when the July-December $300 also runs out.
    - Name the US on screen. Any hotel price must come from a listing seen on the day, labelled as an example.
 
@@ -57,6 +57,7 @@ Waiting on verification (don't script yet):
 - **(UK) Avios Balance Boost cheapest rate 0.92p → 0.97p per Avios from Dec 1** — file `research/2026-12-12.md`.
 
 Already made, so don't repeat these unless the angle is clearly different:
+- **Amex Platinum (US) FHR two-night rule from Jan 1** (`videos/amex-fhr-two-night-jan-1.mp4`, made Dec 12; check the video for its exact angle). The Amex Platinum lodging-credit facts below stay usable as supporting material.
 - **Cathay fuel surcharge on a "free" flight** (`videos/cathay-fuel-surcharge-free-flight.mp4`, made Dec 11; check the video for its exact angle). The Cathay surcharge facts below stay usable as supporting material.
 - **Qatar My List six-month lock** (`videos/avios-family-list-6-month-lock.mp4`, made Dec 10; check the video for its exact angle).
 - **Fund fees, the $29,000 gap** (`videos/fund-fee-29000-gap.mp4`, made Dec 9; check the video for its exact angle).
